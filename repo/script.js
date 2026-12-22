@@ -45,7 +45,9 @@ let currentCard = 0;
 function goToCard(number) {
   const safeNumber = Math.max(0, Math.min(cards.length - 1, number));
   if (feed.contains(document.activeElement)) feed.focus({ preventScroll: true });
-  cards[safeNumber].scrollIntoView({ behavior: wantsLessMotion.matches ? "auto" : "smooth" });
+  setTimeout(() => {
+    cards[safeNumber].scrollIntoView({ behavior: wantsLessMotion.matches ? "auto" : "smooth" });
+  }, 50);
 }
 
 function showCard(number) {
@@ -161,8 +163,7 @@ function playAgain() {
   audienceButtons.forEach((button) => button.setAttribute("aria-pressed", false));
   wrongAnswer.classList.remove("wrong");
   rightAnswer.classList.remove("right");
-  feed.focus({ preventScroll: true });
-  setTimeout(() => goToCard(0), 50);
+  goToCard(0);
 }
 
 playAgainButton.addEventListener("click", playAgain);
