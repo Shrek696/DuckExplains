@@ -15,7 +15,7 @@
   3. Page          the black background
   4. Drawings      the duck and the box
   5. Top           the big duck, the title and Start
-  6. Lessons       the orange and the yellow card
+  6. Lessons       the orange, yellow and pink card
   7. Soon          the grey ones
   8. Bottom line
   9. Movement      the hopping
@@ -46,7 +46,7 @@
   --orange: #ff8a1f;
   --cyan: #3fd8ff;
   --blue: #3f8cff;
-  --pink: #ff8ad0;
+  --pink: #ff6ec7;
   --grey: #24262d;
   --light-grey: #b9bcc4;
   --box: #8f4a1c;
@@ -198,12 +198,13 @@ h1 {
 
 .repo-lesson { background: var(--orange); }
 .fork-lesson { background: var(--yellow); }
+.star-lesson { background: var(--pink); }
 .first-duck { --duck-color: var(--white); }
 .copied-duck { --duck-color: var(--blue); }
 
 .soon-lessons {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 14px;
   margin: 0;
   padding: 0;
@@ -254,7 +255,23 @@ footer {
   }
 
   .lessons {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .lesson {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    padding: 24px 16px;
+    text-align: center;
+  }
+
+  .lesson svg {
+    width: auto;
+    height: 130px;
+  }
+
+  .lesson h2 {
+    font-size: 30px;
   }
 }
 
