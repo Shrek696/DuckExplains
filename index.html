@@ -14,9 +14,8 @@
   1. Page info     the title, and where the look and taps live
   2. Drawings      the duck, the box and the small signs
   3. Top           the big duck, the title and Start
-  4. Lessons       the lessons you can open now
-  5. Soon          the lessons that are not ready yet
-  6. Bottom line   free, no download, no account
+  4. Lessons       one card for each lesson
+  5. Bottom line   free, no download, no account
 
   Try it: change "Start" to "Go!" and reload the page.
 ==============================================================
@@ -79,7 +78,6 @@
       <path d="M31 40H60" stroke="#4fdc6b" stroke-width="10" stroke-linecap="round"/>
       <path d="M30 58H71M30 70H71M30 82H54" stroke="#b9bcc4" stroke-width="6" stroke-linecap="round"/>
     </symbol>
-    <symbol id="commit" viewBox="0 0 24 24"><path d="M1 12H7M17 12H23" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
   </defs>
 </svg>
 
@@ -124,11 +122,18 @@
       </svg>
       <h2>4. What is a <span translate="no">README</span>?</h2>
     </a>
+    <a class="lesson commit-lesson" href="commit/index.html">
+      <svg viewBox="0 0 400 340" aria-hidden="true">
+        <path d="M20 290H380" stroke="#000" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="80" cy="290" r="34"/>
+        <circle cx="200" cy="290" r="34"/>
+        <circle cx="320" cy="290" r="34"/>
+        <path d="M65 291L76 302L96 279M185 291L196 302L216 279M305 291L316 302L336 279" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        <use href="#duck" x="66" y="4" width="260" height="256"/>
+      </svg>
+      <h2>5. What is a commit?</h2>
+    </a>
   </nav>
-
-  <ul class="soon-lessons" aria-label="Coming soon">
-    <li><svg aria-hidden="true"><use href="#commit"/></svg><b>Commit</b><small>Soon</small></li>
-  </ul>
 
   <footer>Free. No download. No account.</footer>
 

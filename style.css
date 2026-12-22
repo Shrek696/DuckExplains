@@ -16,10 +16,9 @@
   4. Drawings      the duck and the box
   5. Top           the big duck, the title and Start
   6. Lessons       one color for each lesson
-  7. Soon          the grey ones
-  8. Bottom line
-  9. Movement      the hopping
-  10. Big screens, and less movement
+  7. Bottom line
+  8. Movement      the hopping
+  9. Big screens, and less movement
 
   Try it: change --orange to #3fd8ff and reload the page.
 ==============================================================
@@ -48,7 +47,7 @@
   --blue: #3f8cff;
   --pink: #ff6ec7;
   --green: #4fdc6b;
-  --grey: #24262d;
+  --purple: #b98aff;
   --light-grey: #b9bcc4;
   --box: #8f4a1c;
   --box-light: #c9793a;
@@ -201,43 +200,9 @@ h1 {
 .fork-lesson { background: var(--yellow); }
 .star-lesson { background: var(--pink); }
 .readme-lesson { background: var(--green); }
+.commit-lesson { background: var(--purple); }
 .first-duck { --duck-color: var(--white); }
 .copied-duck { --duck-color: var(--blue); }
-
-.soon-lessons {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
-  gap: 14px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.soon-lessons li {
-  display: grid;
-  justify-items: center;
-  gap: 4px;
-  padding: 16px 6px;
-  border-radius: 22px;
-  background: var(--grey);
-  color: var(--light-grey);
-}
-
-.soon-lessons svg {
-  width: 32px;
-  height: 32px;
-  margin-bottom: 4px;
-  filter: grayscale(1);
-  opacity: .7;
-}
-
-.soon-lessons b {
-  font-size: 18px;
-}
-
-.soon-lessons small {
-  font-size: 15px;
-}
 
 footer {
   padding-top: 14px;
@@ -258,6 +223,12 @@ footer {
 
   .lessons {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .lesson:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    grid-template-columns: 112px auto;
+    justify-content: center;
   }
 }
 

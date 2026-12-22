@@ -52,7 +52,7 @@ In any modern browser. Nothing to download.
 - [x] [What is a fork?](https://shrek696.github.io/DuckExplains/fork/)
 - [x] [What is a star?](https://shrek696.github.io/DuckExplains/star/)
 - [x] [What is a README?](https://shrek696.github.io/DuckExplains/readme/)
-- [ ] What is a commit?
+- [x] [What is a commit?](https://shrek696.github.io/DuckExplains/commit/)
 
 ---
 
