@@ -394,7 +394,7 @@ input:focus-visible {
 }
 
 #card-4 .scene {
-  width: min(100% + 28px, 600px, 66vh);
+  width: min(100% + 12px, 600px, 66vh);
 }
 
 .visitor {

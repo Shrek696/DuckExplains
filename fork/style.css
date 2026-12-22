@@ -474,6 +474,10 @@ button svg {
     font-size: 88px;
   }
 
+  .big-duck {
+    scale: .6;
+  }
+
   #card-3 .pair {
     width: 76vh;
   }
