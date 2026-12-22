@@ -673,6 +673,20 @@ input:focus-visible {
     left: auto;
   }
 
+  .things {
+    grid-template-columns: repeat(3, 112px);
+    justify-content: center;
+    width: auto;
+  }
+
+  .thing svg {
+    width: 18vh;
+  }
+
+  #card-2 .scene {
+    width: 32vh;
+  }
+
   .answers {
     grid-template-columns: 1fr 1fr;
   }

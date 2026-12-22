@@ -44,6 +44,7 @@ let currentCard = 0;
 
 function goToCard(number) {
   const safeNumber = Math.max(0, Math.min(cards.length - 1, number));
+  if (feed.contains(document.activeElement)) feed.focus({ preventScroll: true });
   cards[safeNumber].scrollIntoView({ behavior: wantsLessMotion.matches ? "auto" : "smooth" });
 }
 
@@ -160,7 +161,8 @@ function playAgain() {
   audienceButtons.forEach((button) => button.setAttribute("aria-pressed", false));
   wrongAnswer.classList.remove("wrong");
   rightAnswer.classList.remove("right");
-  goToCard(0);
+  feed.focus({ preventScroll: true });
+  setTimeout(() => goToCard(0), 50);
 }
 
 playAgainButton.addEventListener("click", playAgain);
