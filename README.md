@@ -54,6 +54,8 @@ In any modern browser. Nothing to download.
 - [x] [What is a README?](https://shrek696.github.io/DuckExplains/readme/)
 - [x] [What is a commit?](https://shrek696.github.io/DuckExplains/commit/)
 
+Next: [Part 2 of DuckExplains](https://shrek696.github.io/DuckExplains-2/)
+
 ---
 
 Something wrong or hard to understand? Open an issue.
