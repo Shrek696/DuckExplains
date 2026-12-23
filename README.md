@@ -56,6 +56,8 @@ In any modern browser. Nothing to download.
 
 Next: [Part 2 of DuckExplains](https://shrek696.github.io/DuckExplains-2/)
 
+Then: [Part 3 of DuckExplains](https://shrek696.github.io/DuckExplains-3/)
+
 ---
 
 Something wrong or hard to understand? Open an issue.
